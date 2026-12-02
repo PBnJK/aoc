@@ -3,6 +3,7 @@
 
 #include <cassert>
 #include <fstream>
+#include <sstream>
 #include <string>
 #include <vector>
 
@@ -11,6 +12,23 @@
 
 struct ISolver {
 protected:
+	std::string read_all(const std::string &path) const {
+		std::ifstream fp(path);
+		assert(fp.is_open());
+
+		std::ostringstream sstr;
+		sstr << fp.rdbuf();
+
+		std::string str = sstr.str();
+		fp.close();
+
+		if( str.at(str.size() - 1) == '\n' ) {
+			str.erase(str.size() - 1);
+		}
+
+		return str;
+	}
+
 	std::vector<std::string> read_delim(const std::string &path, const char delim) const {
 		std::ifstream fp(path);
 		assert(fp.is_open());
@@ -20,6 +38,8 @@ protected:
 		while( std::getline(fp, buffer, delim) ) {
 			lines.push_back(buffer);
 		}
+
+		fp.close();
 
 		return lines;
 	}
@@ -34,6 +54,8 @@ protected:
 			lines.push_back(buffer);
 		}
 
+		fp.close();
+
 		return lines;
 	}
 
@@ -47,6 +69,8 @@ protected:
 			const size_t number = std::stoi(buffer);
 			numbers.push_back(number);
 		}
+
+		fp.close();
 
 		return numbers;
 	}

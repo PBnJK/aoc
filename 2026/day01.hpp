@@ -1,5 +1,4 @@
-#ifndef GUARD_AOC_2026_DAY_01_H_
-#define GUARD_AOC_2026_DAY_01_H_
+#pragma once
 
 #include <algorithm>
 #include <cstddef>
@@ -49,5 +48,3 @@ public:
 		return std::to_string(M);
 	}
 };
-
-#endif // !GUARD_AOC_2026_DAY_01_H_
