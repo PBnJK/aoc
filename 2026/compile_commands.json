@@ -1,0 +1,17 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-pedantic",
+      "-o",
+      "build/aoc2026",
+      "main.cpp"
+    ],
+    "directory": "/home/pedrob/projects/aoc/2026",
+    "file": "/home/pedrob/projects/aoc/2026/main.cpp",
+    "output": "/home/pedrob/projects/aoc/2026/build/aoc2026"
+  }
+]

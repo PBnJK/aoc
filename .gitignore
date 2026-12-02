@@ -2,6 +2,10 @@
 **/src/__pycache__/
 **/venv/
 
+# C++ stuff
+**/.cache/
+**/build/
+
 # Don't track inputs
 # Wouldn't want to make them reverse-engineerable now would we?
 **/input/
