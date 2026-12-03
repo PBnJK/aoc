@@ -10,10 +10,12 @@
 
 #include "day01.hpp"
 #include "day02.hpp"
+#include "day03.hpp"
 
 static const std::vector<ISolver *> solvers = {
 	new Day01(),
 	new Day02(),
+	new Day03(),
 };
 
 int main(int argc, char *argv[]) {
